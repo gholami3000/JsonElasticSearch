@@ -1,0 +1,52 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+.card {
+    background-color: #1e1e1e;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.card-header {
+    background-color: #2c2c2c;
+    font-weight: bold;
+}
+
+.spinner-border-sm {
+    margin-left: 0.5rem;
+}
+
+#searchResults .list-group-item {
+    background-color: #2c2c2c;
+    color: #e0e0e0;
+    border-color: #3d3d3d;
+}
+
+.search-item-field {
+    font-weight: bold;
+    color: #0d6efd;
+    margin-left: 0.5rem;
+}
+
+.search-item-value {
+    color: #e0e0e0;
+}
+
+.pagination .page-link {
+    background-color: #2c2c2c;
+    border-color: #3d3d3d;
+    color: #e0e0e0;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: #1e1e1e;
+    color: #6c757d;
+}
